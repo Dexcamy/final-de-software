@@ -1,0 +1,2 @@
+primero|1234|0.0|Comida:0.0-0.0,Salud:0.0-0.0,Pasaje:0.0-0.0,Deudas:0.0-0.0,Otros:0.0-0.0||False:0.0:
+marcia|12345|9900.0|Comida:0.0-0.0,Salud:0.0-100.0,Pasaje:0.0-0.0,Deudas:0.0-0.0,Otros:0.0-0.0||False:0.0:
